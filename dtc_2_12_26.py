@@ -39,7 +39,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/content/heart-1.csv')
+df = pd.read_csv('heart.csv')
 
 df
 
